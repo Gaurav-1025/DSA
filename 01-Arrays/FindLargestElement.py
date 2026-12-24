@@ -15,12 +15,26 @@
 
 
 # numbers = [10,20,5,40,15]
+# numbers = [50,55,89,60,-1,60]
+
+# largest = numbers[0]
+
+# for x in numbers:
+#     if(x > largest):
+#         largest = x
+
+# print(largest)
+
+
+# numbers = []
 numbers = [50,55,89,60,-1,60]
 
-largest = numbers[0]
-
-for x in numbers:
-    if(x > largest):
-        largest = x
-
-print(largest)
+if(len(numbers) == 0):
+        print('There is no data')
+else:
+    largest = numbers[0]
+    for x in numbers:
+        if(x > largest):
+            largest = x
+    print(largest)
+     
