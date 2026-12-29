@@ -1,7 +1,6 @@
 s = "swiss"
 frequency ={}
 
-
 for char in s:
     if(char in frequency):
         frequency[char] += 1
