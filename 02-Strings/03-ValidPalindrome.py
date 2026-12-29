@@ -14,5 +14,3 @@ while left < right:
         right -= 1
 else:
     print("String is palindrome")
-
-
